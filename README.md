@@ -1,8 +1,8 @@
-<a href="https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.zip"><img src="assets/readme.webp" alt="native265: big videos in, small videos out. A cheerful piece of film pulls a tape measure tight around its waist." width="100%"></a>
+<a href="https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.zip"><img src="assets/readme.webp" alt="native265: big videos in, small videos out. Runs on your GPU, not your CPU. A cheerful piece of film pulls a tape measure tight around its waist." width="100%"></a>
 
 # native265
 
-Makes your videos much smaller and keeps them looking good. Your NVIDIA graphics card does the work, so it is quick.
+**The GPU-native H.265 encoder.** It makes your videos much smaller and keeps them looking good, and it does its thinking on your graphics card instead of your processor.
 
 **[Windows](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.zip)** · **[Linux](https://github.com/LunarWerxs/native265/releases/latest/download/native265-linux-x64.tar.gz)** · **[For Claude Desktop](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.mcpb)** · [What is this?](#what-is-this)
 
@@ -18,6 +18,8 @@ The first time, it may ask to fetch one free helper, ffmpeg. Press Enter.
 
 ## TL;DR
 
+- **GPU-native.** Built from the ground up for the graphics card. Every decision about your video is made there.
+- **Your processor gets to rest.** It only reads the file and writes the result down.
 - **Quick.** A 2-hour film in 1080p takes about 6 minutes on an RTX 4070 Ti, at the speed we measured [below](#how-fast).
 - **Everything comes along:** sound, subtitles, chapters and HDR10.
 - **Plays almost everywhere.** The new file is H.265 (also called HEVC), which phones, TVs and players of the last years know.
@@ -51,9 +53,30 @@ Raw video is enormous: one film would fill a whole hard drive. An *encoder* is t
 </details>
 
 <details>
-<summary>How is it different from x265 or HandBrake?</summary>
+<summary>What does "GPU-native" mean?</summary>
 
-x265 is the best-known H.265 encoder. It runs on the processor, and it is careful but slow. HandBrake is a window around encoders such as x265. native265 is an encoder of its own that thinks on the graphics card, which is why it is several times as fast.
+Most careful encoders, x265 among them, were written for the processor (CPU), which works through a video with a few dozen threads at best. A graphics card (GPU) has thousands of small cores. native265 was designed for those from the first line: searching for motion, choosing how to split each picture, deciding what to keep, all of it runs there. The processor reads the file and writes the finished bits.
+
+</details>
+
+<details>
+<summary>Is this x265, or a version of it?</summary>
+
+No. H.265 is the *format*, the kind of file that comes out. x265 is one well-known program that makes such files, on the processor. native265 is another, written by us, for the graphics card. We compare ourselves with x265 because it is the one people measure by.
+
+</details>
+
+<details>
+<summary>Is this NVENC, the encoder already built into NVIDIA cards?</summary>
+
+No. NVENC is a fixed chip on the card that encodes in its own way. native265 does not use it. It runs as a program on the card's main cores, so how your video is packed is decided by our own encoder.
+
+</details>
+
+<details>
+<summary>And HandBrake?</summary>
+
+HandBrake is a window around encoders such as x265. native265 is an encoder of its own.
 
 </details>
 
@@ -79,13 +102,13 @@ Yes, from a terminal. A higher `--crf` is smaller, a lower one looks better; 22 
 
 One 1080p movie file to another, with an RTX 4070 Ti and a 32-thread processor, at quality 22:
 
-| | Frames a second | File size at the same measured quality |
-|---|---|---|
-| native265 `faster` | **573** | about 7% smaller |
-| native265 `fast` (the default) | **450** | about 9% smaller |
-| native265 `small` | **233** | about 12% smaller |
-| x265 `fast` | 85 | the yardstick |
-| x265 `medium` | 65 | about 4% larger |
+| | Runs on | Frames a second | File size at the same measured quality |
+|---|---|---|---|
+| native265 `faster` | GPU | **573** | about 7% smaller |
+| native265 `fast` (the default) | GPU | **450** | about 9% smaller |
+| native265 `small` | GPU | **233** | about 12% smaller |
+| x265 `fast` | CPU | 85 | the yardstick |
+| x265 `medium` | CPU | 65 | about 4% larger |
 
 <details>
 <summary>How we measured</summary>
