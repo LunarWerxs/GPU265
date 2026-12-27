@@ -76,7 +76,7 @@ No. NVENC is a fixed chip on the card that encodes in its own way. GPU265 does n
 <details>
 <summary>And HandBrake?</summary>
 
-HandBrake is a window around encoders such as x265. GPU265 is an encoder of its own.
+HandBrake is a window around encoders such as x265. GPU265 is an encoder of its own. If you make a program like that, see "Inside your own program" below.
 
 </details>
 
@@ -144,6 +144,15 @@ Ask your assistant to "make this video smaller". It can look at videos, encode s
 - **Claude Desktop:** open [this file](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.mcpb) (Windows).
 - **Claude Code:** `claude mcp add gpu265 -- "C:\path\to\gpu265.exe" --mcp`
 - **Others:** `{ "mcpServers": { "gpu265": { "command": "C:\\path\\to\\gpu265.exe", "args": ["--mcp"] } } }`
+
+</details>
+
+<details>
+<summary>Inside your own program</summary>
+
+GPU265 also comes as a library for [Windows](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-library-windows-x64.zip) and [Linux](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-library-linux-x64.tar.gz): one file, a plain C header, a complete example. Open an encoder, send pictures, receive packets. Same bytes and same speed as the program, no CUDA to install, and it says so politely when there is no fitting card. You may ship it with your program; the header is free for any use.
+
+It is made for files, not for live streaming: it looks some twenty pictures ahead.
 
 </details>
 

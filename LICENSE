@@ -6,6 +6,7 @@ IN SHORT (this part is a summary; the terms below are what counts)
 - Above that, you need a paid license. You may try it for 60 days first.
 - The videos you make are yours.
 - Do not take the program apart, resell it, or rename it.
+- We may update it or stop, and promise no support.
 - H.265 is covered by patents that belong to others. This license does not include them.
 
 
@@ -43,6 +44,7 @@ This is an agreement between LunarWerx LLC, a Missouri limited liability company
 7. Including it in your own product
    A Free User may include the unchanged Software, with this file and CREDITS.txt, in a product that does substantially more
    than encode video. The users of that product must follow this agreement.
+   The files gpu265.h and example.c may be copied, changed and given out by anyone, in any program, without conditions.
 
 8. Patents on H.265
    The Software writes video in the H.265 / HEVC format. Patents that belong to others may cover making, sending or playing
@@ -73,9 +75,10 @@ This is an agreement between LunarWerx LLC, a Missouri limited liability company
 
 14. Law
    The laws of the State of Missouri, USA, apply, without its conflict-of-laws rules. Disputes go to the state or federal
-   courts in Missouri.
+   courts in Missouri. Rights that the law of your country gives you as a consumer, and that cannot be given up, stay yours.
 
-15. Later versions
-   A new version may come with new terms. The version you have keeps the terms it came with.
+15. Updates and later versions
+   We may change, update or stop the Software at any time, and owe you no updates and no support unless a paid license says
+   so. A new version may come with new terms. The version you have keeps the terms it came with.
 
 Paid licenses and questions: lunawerx@gmail.com, https://lunarwerx.com
