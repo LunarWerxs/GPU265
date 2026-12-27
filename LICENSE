@@ -1,0 +1,81 @@
+native265 Software License Agreement
+Copyright (c) 2026 LunarWerx LLC. All rights reserved.
+
+IN SHORT (this part is a summary; the terms below are what counts)
+- Free for people, schools, and organisations with less than US$1 million of yearly revenue, paid work included.
+- Above that, you need a paid license. You may try it for 60 days first.
+- The videos you make are yours.
+- Do not take the program apart, resell it, or rename it.
+- H.265 is covered by patents that belong to others. This license does not include them.
+
+
+TERMS
+
+This is an agreement between LunarWerx LLC, a Missouri limited liability company trading as LunarWerx Studios ("LunarWerx",
+"we"), and the person or organisation that uses the Software ("you"). By using the Software you accept it.
+
+1. Definitions
+   "Software": the native265 program in the form we give it out, its documentation, and any updates we provide.
+   "Revenue": your total revenue in your last full financial year, together with that of every company that controls you,
+   that you control, or that is under the same control. For a public body or a non-profit it is the yearly budget.
+   "Free User": (a) a person using the Software for themselves, (b) a school, university or their students, or (c) an
+   organisation or business whose Revenue is below US$1,000,000.
+
+2. Free use
+   A Free User may install and use the Software for any purpose, commercial work included, at no charge.
+
+3. Paid use
+   Anyone who is not a Free User needs a written license from us, except for one trial of up to 60 days. A Free User whose
+   Revenue reaches US$1,000,000 has 90 days to obtain one. On request you will confirm in writing which case applies to you.
+
+4. Work for others
+   If you encode mainly for one client or group of companies that is not a Free User, that client needs a paid license.
+
+5. Your videos
+   We claim no rights in what you encode. You may use, show and sell it without naming us.
+
+6. What you may not do
+   You may not (a) sell, rent or sublicense the Software, or give it out except as section 7 allows; (b) offer it to others
+   as an encoding service if you are not a Free User and have no paid license that says so; (c) change it, or remove or hide
+   notices; (d) reverse engineer, decompile or disassemble it, or use it to build a competing encoder, except where the law
+   gives you that right whatever this agreement says. You may measure it and publish your results.
+
+7. Including it in your own product
+   A Free User may include the unchanged Software, with this file and CREDITS.txt, in a product that does substantially more
+   than encode video. The users of that product must follow this agreement.
+
+8. Patents on H.265
+   The Software writes video in the H.265 / HEVC format. Patents that belong to others may cover making, sending or playing
+   such video. This license gives you no rights under those patents, and its price does not include them. You are responsible
+   for finding out which patent licenses your use needs and for obtaining them. The Software is made for professional
+   encoding and distribution of video.
+
+9. Parts by others
+   Parts of the Software come from others under their own terms, listed in CREDITS.txt. Those terms apply to those parts.
+   The Software runs only on NVIDIA hardware.
+
+10. Ownership
+   The Software is licensed, not sold. LunarWerx keeps all rights that this agreement does not give you.
+
+11. Ending
+   If you break this agreement and do not put it right within 30 days of our notice, your right to use the Software ends and
+   you must delete your copies. Sections 5, 6 and 8 to 14 stay in force.
+
+12. No warranty
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT
+   WARRANTY OF ANY KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE
+   AND NON-INFRINGEMENT.
+
+13. Limit of liability
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, LUNARWERX LLC IS NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR
+   PUNITIVE DAMAGES, OR FOR LOST PROFITS, REVENUE OR DATA. OUR TOTAL LIABILITY IS LIMITED TO WHAT YOU PAID US FOR THE SOFTWARE
+   IN THE 12 MONTHS BEFORE THE CLAIM, OR US$10 IF YOU USE IT FREE OF CHARGE.
+
+14. Law
+   The laws of the State of Missouri, USA, apply, without its conflict-of-laws rules. Disputes go to the state or federal
+   courts in Missouri.
+
+15. Later versions
+   A new version may come with new terms. The version you have keeps the terms it came with.
+
+Paid licenses and questions: lunawerx@gmail.com, https://lunarwerx.com
