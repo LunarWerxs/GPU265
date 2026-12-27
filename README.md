@@ -1,18 +1,18 @@
-<a href="https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.zip"><img src="assets/readme.webp" alt="native265: big videos in, small videos out. Runs on your GPU, not your CPU. A cheerful piece of film pulls a tape measure tight around its waist." width="100%"></a>
+<a href="https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.zip"><img src="assets/readme.webp" alt="GPU265 Ultraviolet: big videos in, small videos out. Runs on your GPU, not your CPU. A cheerful piece of film pulls a tape measure tight around its waist." width="100%"></a>
 
-# native265
+# GPU265 Ultraviolet
 
 **The GPU-native H.265 encoder.** It makes your videos much smaller and keeps them looking good, and it does its thinking on your graphics card instead of your processor.
 
-**[Windows](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.zip)** · **[Linux](https://github.com/LunarWerxs/native265/releases/latest/download/native265-linux-x64.tar.gz)** · **[For Claude Desktop](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.mcpb)** · [What is this?](#what-is-this)
+**[Windows](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.zip)** · **[Linux](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-linux-x64.tar.gz)** · **[For Claude Desktop](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.mcpb)** · [What is this?](#what-is-this)
 
-[![Release](https://img.shields.io/github/v/release/LunarWerxs/native265?sort=semver&color=6b3df5)](https://github.com/LunarWerxs/native265/releases) [![Stars](https://img.shields.io/github/stars/LunarWerxs/native265?color=f6b02e)](https://github.com/LunarWerxs/native265/stargazers) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
+[![Release](https://img.shields.io/github/v/release/LunarWerxs/GPU265?sort=semver&color=6b3df5)](https://github.com/LunarWerxs/GPU265/releases) [![Stars](https://img.shields.io/github/stars/LunarWerxs/GPU265?color=f6b02e)](https://github.com/LunarWerxs/GPU265/stargazers) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
 
 ## Three steps
 
-1. **[Download it](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.zip)** and unzip it. There is nothing to install.
-2. **Double-click `native265.exe`** and pick your videos. Or drop them on it.
-3. **Done.** `movie.mkv` gets a smaller twin beside it: `movie.native265.mkv`. Your original stays as it is.
+1. **[Download it](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.zip)** and unzip it. There is nothing to install.
+2. **Double-click `gpu265.exe`** and pick your videos. Or drop them on it.
+3. **Done.** `movie.mkv` gets a smaller twin beside it: `movie.gpu265.mkv`. Your original stays as it is.
 
 The first time, it may ask to fetch one free helper, ffmpeg. Press Enter.
 
@@ -30,7 +30,7 @@ The first time, it may ask to fetch one free helper, ffmpeg. Press Enter.
 
 You need an **NVIDIA GTX 16, RTX 20, RTX 30, RTX 40 or RTX 50** card and Windows 10 or 11, or Linux.
 
-Not sure? Open a terminal in the folder and type `.\native265 --check`. It says *Ready* or what is missing.
+Not sure? Open a terminal in the folder and type `.\gpu265 --check`. It says *Ready* or what is missing.
 
 <details>
 <summary>The small print</summary>
@@ -48,35 +48,35 @@ Not sure? Open a terminal in the folder and type `.\native265 --check`. It says 
 <details>
 <summary>What is an encoder?</summary>
 
-Raw video is enormous: one film would fill a whole hard drive. An *encoder* is the packer. It finds what repeats from picture to picture and writes that down only once. A better packer makes a smaller file that looks as good. H.265 is the packing method; native265 is our packer for it.
+Raw video is enormous: one film would fill a whole hard drive. An *encoder* is the packer. It finds what repeats from picture to picture and writes that down only once. A better packer makes a smaller file that looks as good. H.265 is the packing method; GPU265 is our packer for it.
 
 </details>
 
 <details>
 <summary>What does "GPU-native" mean?</summary>
 
-Most careful encoders, x265 among them, were written for the processor (CPU), which works through a video with a few dozen threads at best. A graphics card (GPU) has thousands of small cores. native265 was designed for those from the first line: searching for motion, choosing how to split each picture, deciding what to keep, all of it runs there. The processor reads the file and writes the finished bits.
+Most careful encoders, x265 among them, were written for the processor (CPU), which works through a video with a few dozen threads at best. A graphics card (GPU) has thousands of small cores. GPU265 was designed for those from the first line: searching for motion, choosing how to split each picture, deciding what to keep, all of it runs there. The processor reads the file and writes the finished bits.
 
 </details>
 
 <details>
 <summary>Is this x265, or a version of it?</summary>
 
-No. H.265 is the *format*, the kind of file that comes out. x265 is one well-known program that makes such files, on the processor. native265 is another, written by us, for the graphics card. We compare ourselves with x265 because it is the one people measure by.
+No. H.265 is the *format*, the kind of file that comes out. x265 is one well-known program that makes such files, on the processor. GPU265 is another, written by us, for the graphics card. We compare ourselves with x265 because it is the one people measure by.
 
 </details>
 
 <details>
 <summary>Is this NVENC, the encoder already built into NVIDIA cards?</summary>
 
-No. NVENC is a fixed chip on the card that encodes in its own way. native265 does not use it. It runs as a program on the card's main cores, so how your video is packed is decided by our own encoder.
+No. NVENC is a fixed chip on the card that encodes in its own way. GPU265 does not use it. It runs as a program on the card's main cores, so how your video is packed is decided by our own encoder.
 
 </details>
 
 <details>
 <summary>And HandBrake?</summary>
 
-HandBrake is a window around encoders such as x265. native265 is an encoder of its own.
+HandBrake is a window around encoders such as x265. GPU265 is an encoder of its own.
 
 </details>
 
@@ -93,7 +93,7 @@ It was packed well before. Large files gain the most: recordings, discs, camera 
 Yes, from a terminal. A higher `--crf` is smaller, a lower one looks better; 22 is the default, and 18 to 24 suits most video. `--preset small` takes longer and saves more.
 
 ```text
-.\native265 --input movie.mkv --output small.mkv --crf 24 --preset small
+.\gpu265 --input movie.mkv --output small.mkv --crf 24 --preset small
 ```
 
 </details>
@@ -104,9 +104,9 @@ One 1080p movie file to another, with an RTX 4070 Ti and a 32-thread processor, 
 
 | | Runs on | Frames a second | File size at the same measured quality |
 |---|---|---|---|
-| native265 `faster` | GPU | **573** | about 7% smaller |
-| native265 `fast` (the default) | GPU | **450** | about 9% smaller |
-| native265 `small` | GPU | **233** | about 12% smaller |
+| GPU265 `faster` | GPU | **573** | about 7% smaller |
+| GPU265 `fast` (the default) | GPU | **450** | about 9% smaller |
+| GPU265 `small` | GPU | **233** | about 12% smaller |
 | x265 `fast` | CPU | 85 | the yardstick |
 | x265 `medium` | CPU | 65 | about 4% larger |
 
@@ -122,15 +122,15 @@ The sizes are averages over nine clips of films, series, cartoons and anime that
 <details>
 <summary>From a terminal or a script</summary>
 
-On Linux write `./native265` instead of `.\native265`.
+On Linux write `./gpu265` instead of `.\gpu265`.
 
 ```text
-.\native265 movie.mkv
-.\native265 --input movie.mkv --output sample.mkv --start 10:00 --seconds 30
-.\native265 --input in.mkv --output out.mkv --crf 22 --json
+.\gpu265 movie.mkv
+.\gpu265 --input movie.mkv --output sample.mkv --start 10:00 --seconds 30
+.\gpu265 --input in.mkv --output out.mkv --crf 22 --json
 ```
 
-`--json` writes progress and the result as one JSON object a line; the exit code is 0 when all went well. Any program that writes YUV4MPEG2 (ffmpeg, VapourSynth) can feed it: `... | native265 --input - --output out.hevc`. `native265` alone in a terminal lists every option.
+`--json` writes progress and the result as one JSON object a line; the exit code is 0 when all went well. Any program that writes YUV4MPEG2 (ffmpeg, VapourSynth) can feed it: `... | gpu265 --input - --output out.hevc`. `gpu265` alone in a terminal lists every option.
 
 Several encodes at once on one card: add `--shared-card`. Without it about one encode in 1,500 crashed in our tests; the cause is not known yet.
 
@@ -141,23 +141,27 @@ Several encodes at once on one card: add `--shared-card`. Without it about one e
 
 Ask your assistant to "make this video smaller". It can look at videos, encode samples, measure their quality and encode the whole film. It never changes an original and replaces no file unless told to.
 
-- **Claude Desktop:** open [this file](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.mcpb) (Windows).
-- **Claude Code:** `claude mcp add native265 -- "C:\path\to\native265.exe" --mcp`
-- **Others:** `{ "mcpServers": { "native265": { "command": "C:\\path\\to\\native265.exe", "args": ["--mcp"] } } }`
+- **Claude Desktop:** open [this file](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.mcpb) (Windows).
+- **Claude Code:** `claude mcp add gpu265 -- "C:\path\to\gpu265.exe" --mcp`
+- **Others:** `{ "mcpServers": { "gpu265": { "command": "C:\\path\\to\\gpu265.exe", "args": ["--mcp"] } } }`
 
 </details>
 
 ## Stuck?
 
-[Tell us what happened](https://github.com/LunarWerxs/native265/issues/new?template=bug_report.yml) or ask on [Discord](https://discord.gg/PsWpeNUzhk).
+[Tell us what happened](https://github.com/LunarWerxs/GPU265/issues/new?template=bug_report.yml) or ask on [Discord](https://discord.gg/PsWpeNUzhk).
+
+## Why "Ultraviolet"?
+
+It is the name of this edition. Each big new version of GPU265 gets named after another kind of light. Ultraviolet is the first, and every 1.x version belongs to it.
 
 ## License
 
 Proprietary, by **LunarWerx LLC**. This page holds the downloads, the documents and the issue tracker; the source code is private.
 
 - **Free** for people, schools, and organisations with less than US$1 million of yearly revenue, paid work included.
-- **Above that you need a paid license**, after a trial of up to 60 days: [ask for a quote](https://github.com/LunarWerxs/native265/issues/new?template=licence_quote.yml) or write to lunawerx@gmail.com.
+- **Above that you need a paid license**, after a trial of up to 60 days: [ask for a quote](https://github.com/LunarWerxs/GPU265/issues/new?template=licence_quote.yml) or write to lunawerx@gmail.com.
 - The videos you make are yours. Taking the program apart, reselling or renaming it is not allowed.
 - Patents on H.265 belong to others and are not included.
 
-The full terms are in [LICENSE](LICENSE), the parts by others in [CREDITS.txt](CREDITS.txt). native265 is not connected with the x265 project or NVIDIA.
+The full terms are in [LICENSE](LICENSE), the parts by others in [CREDITS.txt](CREDITS.txt). GPU265 is not connected with the x265 project or NVIDIA.

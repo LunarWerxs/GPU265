@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        native265 is free, paid work included, for people, schools and organisations with less than
+        GPU265 is free, paid work included, for people, schools and organisations with less than
         US$1 million of yearly revenue. Above that you need a paid licence from LunarWerx LLC, after
         a trial of up to 60 days. This form starts that conversation.
 
@@ -16,7 +16,7 @@ body:
   - type: textarea
     id: use
     attributes:
-      label: How would you use native265?
+      label: How would you use GPU265?
       description: What you encode, and about how many hours of video a month.
     validations:
       required: true

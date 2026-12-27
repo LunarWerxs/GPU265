@@ -1,4 +1,4 @@
-Parts of native265 by others
+Parts of GPU265 by others
 
 1. HEVC Test Model (HM)
    Parts of the arithmetic coder follow the HEVC reference software of ITU-T and ISO/IEC. Its notice:
