@@ -74,6 +74,13 @@ No. NVENC is a fixed chip on the card that encodes in its own way. GPU265 does n
 </details>
 
 <details>
+<summary>Can I record with it in OBS?</summary>
+
+Yes, with the free [add-on for OBS Studio](https://github.com/LunarWerxs/gpu265-obs). It is for recording, not for live streaming.
+
+</details>
+
+<details>
 <summary>And HandBrake?</summary>
 
 HandBrake is a window around encoders such as x265. GPU265 is an encoder of its own. If you make a program like that, see "Inside your own program" below.
