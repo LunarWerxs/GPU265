@@ -119,7 +119,7 @@ One 1080p movie file to another, with an RTX 4070 Ti and a 32-thread processor, 
 | x265 `fast` | CPU | 85 | the yardstick |
 | x265 `medium` | CPU | 65 | about 4% larger |
 
-Against the encoder chip in NVIDIA's own cards, on an RTX PRO 4500, whose chip is their newest:
+Against the encoder chip in NVIDIA's own cards, on an RTX PRO 4500, whose chip is their newest, in 1080p:
 
 | | Frames a second | File size at the same measured quality |
 |---|---|---|
@@ -129,7 +129,7 @@ Against the encoder chip in NVIDIA's own cards, on an RTX PRO 4500, whose chip i
 | NVENC AV1, best setting | 132 | about 17% smaller |
 | NVENC AV1, middle setting | 416 | about 2% larger |
 
-So AV1 at its best still makes the smallest files, and takes its time. [All the numbers, and when to use which](https://gpu265.lunarwerx.com/compare/).
+So AV1 at its best still makes the smallest files, and takes its time. Films differ: on the 4K film on our site, NVENC H.265 made a smaller file than GPU265 `fast` too (0.88 GB against 1.08 GB), in about three times the time. [All the numbers, and when to use which](https://gpu265.lunarwerx.com/compare/).
 
 <details>
 <summary>How we measured</summary>
