@@ -43,7 +43,7 @@ The sizes are averages over nine clips of films, series, cartoons and anime that
 
 ## Use it
 
-**Windows, without typing:** unzip it, then drop one or more videos on `native265.exe`. `movie.mkv` becomes `movie.native265.mkv`. This version is not signed yet, so Windows may warn about an unrecognised app: choose *More info*, then *Run anyway*.
+**Windows, without typing:** unzip it anywhere (there is nothing to install), then drop one or more videos on `native265.exe`. `movie.mkv` becomes `movie.native265.mkv`. The program is signed by LUNARWERX LLC.
 
 **From a terminal** (on Linux write `./native265`):
 
