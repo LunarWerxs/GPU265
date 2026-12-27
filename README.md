@@ -1,10 +1,12 @@
-<a href="https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.zip"><img src="assets/readme.webp" alt="GPU265 Ultraviolet: big videos in, small videos out. Runs on your GPU, not your CPU. A cheerful piece of film pulls a tape measure tight around its waist." width="100%"></a>
+<a href="https://gpu265.lunarwerx.com/"><img src="assets/readme.webp" alt="GPU265 Ultraviolet: big videos in, small videos out. Runs on your GPU, not your CPU. A cheerful piece of film pulls a tape measure tight around its waist." width="100%"></a>
 
 # GPU265 Ultraviolet
 
-**The GPU-native H.265 encoder.** It makes your videos much smaller and keeps them looking good, and it does its thinking on your graphics card instead of your processor.
+**A GPU-native H.265 (HEVC) video encoder for NVIDIA graphics cards, on Windows and Linux.** It makes your videos much smaller and keeps them looking good, and it does its thinking on your graphics card instead of your processor. Not NVENC, and not x265.
 
-**[Windows](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.zip)** · **[Linux](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-linux-x64.tar.gz)** · **[For Claude Desktop](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.mcpb)** · [What is this?](#what-is-this)
+**A real one:** the 4K film *Tears of Steel* went from 6.7 GB to 1.1 GB in under 3 minutes. [See before and after](https://gpu265.lunarwerx.com/).
+
+**[Windows](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.zip)** · **[Linux](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-linux-x64.tar.gz)** · **[For Claude Desktop](https://github.com/LunarWerxs/GPU265/releases/latest/download/gpu265-windows-x64.mcpb)** · [Website](https://gpu265.lunarwerx.com/) · [What is this?](#what-is-this)
 
 [![Release](https://img.shields.io/github/v/release/LunarWerxs/GPU265?sort=semver&color=6b3df5)](https://github.com/LunarWerxs/GPU265/releases) [![Stars](https://img.shields.io/github/stars/LunarWerxs/GPU265?color=f6b02e)](https://github.com/LunarWerxs/GPU265/stargazers) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
 
@@ -69,14 +71,14 @@ No. H.265 is the *format*, the kind of file that comes out. x265 is one well-kno
 <details>
 <summary>Is this NVENC, the encoder already built into NVIDIA cards?</summary>
 
-No. NVENC is a fixed chip on the card that encodes in its own way. GPU265 does not use it. It runs as a program on the card's main cores, so how your video is packed is decided by our own encoder.
+No. NVENC is a fixed chip on the card that encodes in its own way. GPU265 does not use it. It runs as a program on the card's main cores, so how your video is packed is decided by our own encoder. How the two compare is [below](#how-fast).
 
 </details>
 
 <details>
 <summary>Can I record with it in OBS?</summary>
 
-Yes, with the free [add-on for OBS Studio](https://github.com/LunarWerxs/gpu265-obs). It is for recording, not for live streaming.
+Yes, with the free [add-on for OBS Studio](https://gpu265.lunarwerx.com/obs/). It is for recording, not for live streaming.
 
 </details>
 
@@ -113,9 +115,21 @@ One 1080p movie file to another, with an RTX 4070 Ti and a 32-thread processor, 
 |---|---|---|---|
 | GPU265 `faster` | GPU | **573** | about 7% smaller |
 | GPU265 `fast` (the default) | GPU | **450** | about 9% smaller |
-| GPU265 `small` | GPU | **233** | about 12% smaller |
+| GPU265 `small` | GPU | **233** | about 11% smaller |
 | x265 `fast` | CPU | 85 | the yardstick |
 | x265 `medium` | CPU | 65 | about 4% larger |
+
+Against the encoder chip in NVIDIA's own cards, on an RTX PRO 4500, whose chip is their newest:
+
+| | Frames a second | File size at the same measured quality |
+|---|---|---|
+| GPU265 `fast` | **537** | about 9% smaller than x265 `fast` |
+| GPU265 `small` | **288** | about 11% smaller |
+| NVENC H.265, best setting | 105 | about 2% smaller |
+| NVENC AV1, best setting | 132 | about 17% smaller |
+| NVENC AV1, middle setting | 416 | about 2% larger |
+
+So AV1 at its best still makes the smallest files, and takes its time. [All the numbers, and when to use which](https://gpu265.lunarwerx.com/compare/).
 
 <details>
 <summary>How we measured</summary>
