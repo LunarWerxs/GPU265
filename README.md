@@ -1,19 +1,79 @@
+<a href="https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.zip"><img src="assets/readme.webp" alt="native265: big videos in, small videos out. A cheerful piece of film pulls a tape measure tight around its waist." width="100%"></a>
+
 # native265
 
-Makes videos smaller, fast. An H.265 / HEVC encoder that does all its thinking on your NVIDIA graphics card, for Windows and Linux.
+Makes your videos much smaller and keeps them looking good. Your NVIDIA graphics card does the work, so it is quick.
 
-**[Windows](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.zip)** · **[Linux](https://github.com/LunarWerxs/native265/releases/latest/download/native265-linux-x64.tar.gz)** · **[Claude Desktop extension](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.mcpb)** · [All releases](https://github.com/LunarWerxs/native265/releases)
+**[Windows](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.zip)** · **[Linux](https://github.com/LunarWerxs/native265/releases/latest/download/native265-linux-x64.tar.gz)** · **[For Claude Desktop](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.mcpb)** · [What is this?](#what-is-this)
 
-[![Release](https://img.shields.io/github/v/release/LunarWerxs/native265?sort=semver&color=2e7df6)](https://github.com/LunarWerxs/native265/releases) [![License](https://img.shields.io/badge/license-free_under_%241M_revenue-2ea44f)](#license) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
+[![Release](https://img.shields.io/github/v/release/LunarWerxs/native265?sort=semver&color=6b3df5)](https://github.com/LunarWerxs/native265/releases) [![Stars](https://img.shields.io/github/stars/LunarWerxs/native265?color=f6b02e)](https://github.com/LunarWerxs/native265/stargazers) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
+
+## Three steps
+
+1. **[Download it](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.zip)** and unzip it. There is nothing to install.
+2. **Double-click `native265.exe`** and pick your videos. Or drop them on it.
+3. **Done.** `movie.mkv` gets a smaller twin beside it: `movie.native265.mkv`. Your original stays as it is.
+
+The first time, it may ask to fetch one free helper, ffmpeg. Press Enter.
 
 ## TL;DR
 
-- **About 5 times as fast as x265 `fast`** on our test PC, start to finish; almost 7 times with the quickest setting.
-- **Smaller files at the same measured quality:** about 7 to 12% smaller than x265 `fast`, by preset.
-- **Drop a video on it.** The new file appears beside it with its sound, subtitles, chapters and HDR10. The original stays.
-- **Works from a script, and with an AI** such as Claude, over MCP.
-- **Private.** It runs on your computer and sends nothing anywhere.
+- **Quick.** A 2-hour film in 1080p takes about 6 minutes on an RTX 4070 Ti, at the speed we measured [below](#how-fast).
+- **Everything comes along:** sound, subtitles, chapters and HDR10.
+- **Plays almost everywhere.** The new file is H.265 (also called HEVC), which phones, TVs and players of the last years know.
+- **Private.** Your videos never leave your computer.
 - **Free,** paid work included, for people, schools and organisations under US$1 million of yearly revenue.
+
+## Will it run on my computer?
+
+You need an **NVIDIA GTX 16, RTX 20, RTX 30, RTX 40 or RTX 50** card and Windows 10 or 11, or Linux.
+
+Not sure? Open a terminal in the folder and type `.\native265 --check`. It says *Ready* or what is missing.
+
+<details>
+<summary>The small print</summary>
+
+- Workstation and server cards of those generations work too (T4, A10, L4, L40S, RTX PRO). GTX 10 and older, A100, H100, AMD and Intel cards do not.
+- 1080p takes about 2.3 GB of the card's memory, 4K about 8 GB, 8K 24 GB.
+- 64 bit only. Linux needs glibc 2.35 or newer, such as Ubuntu 22.04, and the package `ffmpeg`.
+- The output is always 10 bit, 4:2:0. HDR10 and HLG stay. Dolby Vision and HDR10+ layers are left out; Dolby Vision profile 5 is refused, as its colours would be wrong.
+- Interlaced video is deinterlaced, and a changing frame rate is made constant.
+
+</details>
+
+## What is this?
+
+<details>
+<summary>What is an encoder?</summary>
+
+Raw video is enormous: one film would fill a whole hard drive. An *encoder* is the packer. It finds what repeats from picture to picture and writes that down only once. A better packer makes a smaller file that looks as good. H.265 is the packing method; native265 is our packer for it.
+
+</details>
+
+<details>
+<summary>How is it different from x265 or HandBrake?</summary>
+
+x265 is the best-known H.265 encoder. It runs on the processor, and it is careful but slow. HandBrake is a window around encoders such as x265. native265 is an encoder of its own that thinks on the graphics card, which is why it is several times as fast.
+
+</details>
+
+<details>
+<summary>My video was already small. Why did it not shrink much?</summary>
+
+It was packed well before. Large files gain the most: recordings, discs, camera footage, older H.264 videos. Packing a file again and again costs a little quality each time, so keep your original until you have looked at the new one.
+
+</details>
+
+<details>
+<summary>Can I make it even smaller, or better looking?</summary>
+
+Yes, from a terminal. A higher `--crf` is smaller, a lower one looks better; 22 is the default, and 18 to 24 suits most video. `--preset small` takes longer and saves more.
+
+```text
+.\native265 --input movie.mkv --output small.mkv --crf 24 --preset small
+```
+
+</details>
 
 ## How fast
 
@@ -34,54 +94,39 @@ The sizes are averages over nine clips of films, series, cartoons and anime that
 
 </details>
 
-## What you need
+## For tinkerers
 
-- An **NVIDIA GTX 16, RTX 20, 30, 40 or 50** card, or a workstation or server card of those generations (T4, A10, L4, L40S, RTX PRO), with a current driver. GTX 10 and older, A100, H100, AMD and Intel cards do not work.
-- About 2.3 GB of the card's memory for 1080p, 8 GB for 4K, 24 GB for 8K.
-- Windows 10 or 11 (64 bit), or Linux (64 bit, glibc 2.35 or newer, such as Ubuntu 22.04).
-- **ffmpeg**, once. On Windows: `winget install ffmpeg`. On Linux: the package `ffmpeg`.
+<details>
+<summary>From a terminal or a script</summary>
 
-## Use it
-
-**Windows, without typing:** unzip it anywhere (there is nothing to install), then drop one or more videos on `native265.exe`. `movie.mkv` becomes `movie.native265.mkv`. The program is signed by LUNARWERX LLC.
-
-**From a terminal** (on Linux write `./native265`):
+On Linux write `./native265` instead of `.\native265`.
 
 ```text
 .\native265 movie.mkv
-.\native265 --input movie.mkv --output small.mp4 --crf 24 --preset small
-.\native265 --check
+.\native265 --input movie.mkv --output sample.mkv --start 10:00 --seconds 30
+.\native265 --input in.mkv --output out.mkv --crf 22 --json
 ```
 
-`--crf` sets the quality: lower is better and larger, 18 to 24 suits most video. `--check` says whether your computer is ready. `native265` alone lists every option.
+`--json` writes progress and the result as one JSON object a line; the exit code is 0 when all went well. Any program that writes YUV4MPEG2 (ffmpeg, VapourSynth) can feed it: `... | native265 --input - --output out.hevc`. `native265` alone in a terminal lists every option.
 
-<details>
-<summary>From scripts and other programs</summary>
-
-```text
-native265 --input "in.mkv" --output "out.mkv" --crf 22 --json
-```
-
-`--json` writes progress and the result as one JSON object a line; the exit code is 0 when all went well. Any program that writes YUV4MPEG2 (ffmpeg, VapourSynth) can feed it: `... | native265 --input - --output out.hevc`. Several encodes at once on one card: add `--shared-card`.
+Several encodes at once on one card: add `--shared-card`. Without it about one encode in 1,500 crashed in our tests; the cause is not known yet.
 
 </details>
 
 <details>
-<summary>For AI assistants (MCP)</summary>
+<summary>With an AI assistant (MCP)</summary>
 
-The assistant can look at videos, encode samples, measure their quality and encode the whole film. It never changes an original and replaces no file unless told to.
+Ask your assistant to "make this video smaller". It can look at videos, encode samples, measure their quality and encode the whole film. It never changes an original and replaces no file unless told to.
 
-- **Claude Desktop:** open [the extension](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.mcpb) (Windows).
+- **Claude Desktop:** open [this file](https://github.com/LunarWerxs/native265/releases/latest/download/native265-windows-x64.mcpb) (Windows).
 - **Claude Code:** `claude mcp add native265 -- "C:\path\to\native265.exe" --mcp`
 - **Others:** `{ "mcpServers": { "native265": { "command": "C:\\path\\to\\native265.exe", "args": ["--mcp"] } } }`
 
 </details>
 
-## Good to know
+## Stuck?
 
-- The output is always 10 bit, 4:2:0. HDR10 and HLG stay. Dolby Vision and HDR10+ layers are left out; Dolby Vision profile 5 is refused, as its colours would be wrong.
-- Interlaced video is deinterlaced, and a changing frame rate is made constant.
-- Several encodes at once without `--shared-card` crashed about once in 1,500 encodes in our tests. The cause is not known yet.
+[Tell us what happened](https://github.com/LunarWerxs/native265/issues/new?template=bug_report.yml) or ask on [Discord](https://discord.gg/PsWpeNUzhk).
 
 ## License
 
